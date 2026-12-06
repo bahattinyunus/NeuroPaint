@@ -203,3 +203,7 @@ Trabzon, Of'ta akademik çalışmalarını sürdüren Çetin, yazılım mimarisi
 <p align="center">
   <sub>❤️ ile <strong>Bahattin Yunus Çetin</strong> tarafından tasarlanmış ve geliştirilmiştir. Sanat için, gelecek için.</sub>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
